@@ -309,6 +309,59 @@ While developing this project, I gained practical knowledge of:
 - Window functions and CASE expressions.
 - Working with MySQL Workbench.
 
+## 📸 Project Screenshots
+
+This section presents the screenshots of the Hospital Management System project executed using MySQL Workbench. Each screenshot demonstrates the SQL queries performed during the project along with their respective output results.
+
+### 1. Database Structure
+Displays all the tables created in the Hospital Management System database, showing the overall database structure.
+
+![Database Structure](Screenshots/Database_Structure.png)
+
+### 2. Patient Records
+Displays the patient information stored in the database, including patient IDs, names, contact details, addresses, and registration dates.
+
+![Patient Records](Screenshots/Patient_Records.png)
+
+### 3. Doctor and Department JOIN
+Demonstrates the use of INNER JOIN to combine doctor details with department information and identify the department associated with each doctor.
+
+![Doctor Department Join](Screenshots/Doctor_Department_Join.png)
+
+### 4. Data Filtering
+Demonstrates the use of the WHERE clause to retrieve patient records based on registration dates and ORDER BY to arrange the results.
+
+![Data Filtering](Screenshots/Data_Filtering.png)
+
+### 5. Grouping and Aggregation
+Shows how GROUP BY and COUNT() are used to calculate the number of different patients associated with each doctor.
+
+![Grouping Aggregation](Screenshots/Grouping_Aggregation.png)
+
+### 6. SQL JOIN Operations
+Demonstrates the use of LEFT JOIN to combine patient and appointment records. It also displays patients who do not have any appointments.
+
+![SQL Joins](Screenshots/SQL_Joins.png)
+
+### 7. Subqueries
+Demonstrates the use of nested SQL queries to identify the patient with the highest total billing amount.
+
+![Subqueries](Screenshots/Subqueries.png)
+
+### 8. Date and String Functions
+Demonstrates SQL functions such as UPPER() for converting patient names into uppercase and DATE_FORMAT() for displaying dates in a specified format.
+
+![Date and String Functions](Screenshots/Date_String_Functions.png)
+
+### 9. Advanced SQL Concepts
+Demonstrates the use of CASE statements, COUNT(), and LEFT JOIN to classify patients into different risk categories based on their medical records.
+
+![Advanced SQL](Screenshots/Advanced_SQL.png)
+
+---
+
+These screenshots provide evidence of the SQL queries executed and their corresponding outputs, covering the major database operations and concepts implemented in this project.
+
 ## ⭐ Conclusion
 
 The Hospital Management System project helped me understand how relational databases are designed and used to manage real-world information.
